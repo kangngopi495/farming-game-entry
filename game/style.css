@@ -1,0 +1,31 @@
+/* Sunny Acres — style.css: page chrome around the canvas. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #2e2113;
+  font-family: system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+main {
+  max-width: 1280px;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+.help {
+  color: #ffe9a8;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 12px 4px 0;
+}
